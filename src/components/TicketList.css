@@ -1,0 +1,7 @@
+.ticket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto; /* Make the list scrollable */
+  padding-right: 5px; /* For scrollbar spacing */
+}

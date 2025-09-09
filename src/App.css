@@ -1,0 +1,80 @@
+/* Full website background for homepage */
+.homepage {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Ensure it takes full viewport height */
+  background-image: url('/new-background.png'); /* Use your image name */
+  background-size: cover; /* Cover entire screen */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent image repetition */
+  padding-top: 60px; /* added: avoid navbar overlap */
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.4); /* Optional overlay */
+  z-index: 0;
+}
+
+.homepage-content {
+  position: relative;
+  z-index: 1;
+  padding: 40px;
+  text-align: center;
+  color: #000;
+}
+
+/* New CSS for homepage text */
+.homepage-text {
+  text-align: center;
+  color: white; /* ensure text is white */
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7); /* improves readability */
+  margin-top: 50px; /* space below navbar */
+}
+
+.homepage-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.homepage-text p {
+  font-size: 24px;
+}
+
+/* Existing CSS - keep everything below as is */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.app-container {
+  display: flex;       /* sidebar + main content side by side */
+  width: 100%;
+  height: 100%;
+}
+
+.main-content {
+  flex: 1;             /* take remaining space next to sidebar */
+  padding: 20px;
+  overflow-y: auto;    /* scroll if form or content is tall */
+}
+
+/* Homepage background and layout (for any other use) */
+.homepage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.homepage h1,
+.homepage p {
+  color: white;
+}

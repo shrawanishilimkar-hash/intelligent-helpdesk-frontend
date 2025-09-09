@@ -1,0 +1,90 @@
+.ticket-list-item {
+  background-color: #fcfcfc;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+
+.ticket-list-item:hover {
+  border-color: #2196f3;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.ticket-list-item.selected {
+    border-color: #2196f3;
+    background-color: #e3f2fd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.ticket-header-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ticket-id {
+  font-weight: bold;
+  color: #555;
+  font-size: 0.9em;
+}
+
+.ticket-status, .ticket-priority {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.75em;
+  font-weight: bold;
+}
+
+.status-new {
+  background-color: #ffe0b2; /* Light Orange */
+  color: #ff9800; /* Orange */
+}
+
+.status-ongoing {
+  background-color: #e0f2f7; /* Light Cyan */
+  color: #00bcd4; /* Cyan */
+}
+
+.status-solved {
+  background-color: #c8e6c9; /* Light Green */
+  color: #4caf50; /* Green */
+}
+
+.priority-high {
+  background-color: #ffcdd2; /* Light Red */
+  color: #f44336; /* Red */
+}
+
+.priority-medium {
+    background-color: #fff9c4; /* Light Yellow */
+    color: #ffeb3b; /* Yellow */
+}
+
+.priority-low {
+    background-color: #e1f5fe; /* Light Blue */
+    color: #2196f3; /* Blue */
+}
+
+.ticket-title {
+  margin: 0 0 8px 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.ticket-description-short {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.ticket-footer-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8em;
+  color: #888;
+}
